@@ -1,0 +1,17 @@
+[project]
+name = "ulttimo-tp"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Am3ricoo",email = "j0se.b3ntz@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-ed-fcad-uner @ git+https://github.com/nachonovello1984/python-ed-fcad-uner.git"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
